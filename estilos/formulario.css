@@ -1,0 +1,74 @@
+/* Caja blanca del formulario */
+#formCuenta {
+    max-width: 500px;
+    margin: 20px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* Cada campo (label + input + error) */
+.campo {
+    margin-bottom: 20px;
+}
+
+/* Texto de las etiquetas */
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #1e3a5f;
+}
+
+/* Las cajas de entrada de texto */
+input {
+    width: 100%;
+    padding: 10px;
+    /* AQUÍ SE SEPARA EL TEXTO DEL BORDE */
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box;
+    /* Para que el padding no rompa el ancho */
+}
+
+/* Cuando haces clic dentro del input */
+input:focus {
+    border-color: #0077b6;
+    outline: none;
+}
+
+/* Botón */
+button {
+    background: #0077b6;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+    width: 100%;
+}
+
+button:hover {
+    background: #1e3a5f;
+}
+
+/* Mensaje de éxito */
+#mensajeExito {
+    color:rgb(14, 11, 190);
+    text-align: center;
+    font-size: 18px;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+/* Mensajes de error */
+#formCuenta .error {
+    color: red !important;
+    font-size: 14px;
+    display: block;
+    margin-top: 3px;
+}

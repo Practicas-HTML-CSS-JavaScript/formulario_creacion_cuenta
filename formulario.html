@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crear cuenta - Museo Madrid</title>
+    <link rel="stylesheet" href="estilos/museosDeMadrid.css" />
+    <link rel="stylesheet" href="estilos/formulario.css" />
+    <script defer src="js/validaciones.js"></script>
+</head>
+
+<body>
+    <header>
+        <h1>Crear cuenta - Club Amigos del Museo: Madrid</h1>
+        <nav>
+            <a href="museosDeMadrid.html">← Volver al inicio</a>
+        </nav>
+    </header>
+
+    <main>
+        <form id="formCuenta">
+            <h2>Regístrate gratis</h2>
+
+            <div class="campo">
+                <label for="nombre">Nombre *</label>
+                <input type="text" id="nombre" required />
+                <span class="error" id="errorNombre"></span>
+            </div>
+
+            <div class="campo">
+                <label for="apellido1">Primer apellido *</label>
+                <input type="text" id="apellido1" required />
+                <span class="error" id="errorApellido1"></span>
+            </div>
+
+            <div class="campo">
+                <label for="apellido2">Segundo apellido</label>
+                <input type="text" id="apellido2" />
+                <span class="error" id="errorApellido2"></span>
+            </div>
+
+            <div class="campo">
+                <label for="fechaNac">Fecha de nacimiento *</label>
+                <input type="date" id="fechaNac" required />
+                <span class="error" id="errorFechaNac"></span>
+            </div>
+
+            <div class="campo">
+                <label for="email">Correo electrónico *</label>
+                <input type="email" id="email" required />
+                <span class="error" id="errorEmail"></span>
+            </div>
+
+            <div class="campo">
+                <label for="password">Contraseña *</label>
+                <input type="password" id="password" required />
+                <span class="error" id="errorPassword"></span>
+            </div>
+
+            <div class="campo">
+                <label for="password2">Repite contraseña *</label>
+                <input type="password" id="password2" required />
+                <span class="error" id="errorPassword2"></span>
+            </div>
+
+            <button type="submit">Crear cuenta</button>
+        </form>
+        <p id="mensajeExito"></p>
+    </main>
+
+    <footer>
+        <p>Naudelyn Lucena Carrillo - Trabajo para el módulo Lenguajes de Marcas</p>
+    </footer>
+</body>
+
+</html>
